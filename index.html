@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMDD | Pragmatic Meaning Drift Detector</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="background-mesh"></div>
+    <main class="app-container">
+        <header>
+            <div class="logo">PMDD<span>.AI</span></div>
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">History</a>
+                <a href="#">Settings</a>
+            </nav>
+            <div class="user-profile">
+                <img src="https://ui-avatars.com/api/?name=Admin&background=4F46E5&color=fff" alt="User">
+            </div>
+        </header>
+
+        <section class="hero-section">
+            <h1>Pragmatic Meaning <br><span class="gradient-text">Drift Detector</span></h1>
+            <p>Advanced agentic AI analysis for semantic shifts, speech acts, and register variations in textual corpora.</p>
+        </section>
+
+        <section class="workspace">
+            <!-- Left Column: Input -->
+            <div class="panel input-panel glass-panel">
+                <h2>Analysis Setup</h2>
+                
+                <div class="upload-zone" id="uploadZone">
+                    <svg viewBox="0 0 24 24" width="48" height="48" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" class="upload-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                    <p>Drag & Drop corpus file here</p>
+                    <span class="file-formats">Supports .TXT, .CSV, .JSON, .PDF</span>
+                    <input type="file" id="fileInput" hidden>
+                    <button class="btn-secondary" onclick="document.getElementById('fileInput').click()">Browse Files</button>
+                </div>
+
+                <div class="form-group">
+                    <label>Target Keyword (Optional)</label>
+                    <input type="text" placeholder="e.g. synergy, paradigm shift">
+                </div>
+
+                <div class="form-group">
+                    <label>OpenAI API Key</label>
+                    <input type="password" placeholder="sk-...">
+                </div>
+
+                <button class="btn-primary glow-effect">Initialize Analysis Agents</button>
+            </div>
+
+            <!-- Right Column: Dashboard -->
+            <div class="panel dashboard-panel glass-panel">
+                <div class="dashboard-header">
+                    <h2>Live Intelligence</h2>
+                    <div class="status-badge pulse"><span class="dot"></span> System Ready</div>
+                </div>
+
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <h3>Drift Score</h3>
+                        <div class="score-value">--<span class="max-score">/10</span></div>
+                    </div>
+                    <div class="metric-card">
+                        <h3>Tokens Analyzed</h3>
+                        <div class="score-value">0</div>
+                    </div>
+                </div>
+
+                <div class="agent-status-list">
+                    <div class="agent-item">
+                        <div class="agent-icon">CP</div>
+                        <div class="agent-info">
+                            <h4>Corpus Preprocessor</h4>
+                            <p>Awaiting data...</p>
+                        </div>
+                    </div>
+                    <div class="agent-item">
+                        <div class="agent-icon">PA</div>
+                        <div class="agent-info">
+                            <h4>Pragmatic Analyzer</h4>
+                            <p>Standby</p>
+                        </div>
+                    </div>
+                    <div class="agent-item">
+                        <div class="agent-icon">SD</div>
+                        <div class="agent-info">
+                            <h4>Semantic Detector</h4>
+                            <p>Standby</p>
+                        </div>
+                    </div>
+                    <div class="agent-item">
+                        <div class="agent-icon">CS</div>
+                        <div class="agent-info">
+                            <h4>Corpus Statistician</h4>
+                            <p>Standby</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="report-actions">
+                    <button class="btn-outline" disabled>Export JSON Report</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
